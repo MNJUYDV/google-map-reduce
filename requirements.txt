@@ -1,0 +1,6 @@
+# MapReduce Architecture Implementation
+# This implementation uses only Python standard library
+# No external dependencies required
+
+# Python 3.7+ recommended
+
